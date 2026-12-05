@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "updated_at": "2026-12-05T11:47:39Z",
+ "query": "élections israéliennes OR \"législatives en Israël\" OR Knesset when:3d",
+ "feeds": {
+  "Google Actualités": "ok (7)",
+  "Le Monde": "ok (0)",
+  "France 24": "ok (1)",
+  "RFI": "ok (3)"
+ },
+ "items": [
+  {
+   "title": "Le grand invité international - Israël: «L'essentiel maintenant est de remplacer Netanyahu», plaide Nitzan Horowitz",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN3VRb3NuaXVKb3ZWNjBKbWJ2OWR0UU41Qzltb0o4bGtxU2YzUUZRX0gzSC0wMUFxVVJJdnhBZGVnRk5pUkRiM0t3RnJLSC1OMmlPM184N3lfVFRxbDZZM0RzRDh6Wm9GVVpGVFFLdmk5RGlBLWk5S3NDRjBZV3Y5WTNZaV9YVEJ0MGlTdVZBR0t4UmdkdWJCVnk4c2ZkdW4xRHBJRW1kejJaVFppUkpKeFVyTWUzNlNSaXhrV0tWSkNVWUxrUlVNbnRzcWg5b0piSFFWX3lIZw?oc=5",
+   "published": "2026-12-03T08:19:35Z"
+  },
+  {
+   "title": "Le grand invité international - Nitzan Horowitz: «L'essentiel maintenant est de remplacer Netanyahu»",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORVdDM2hBUHFnemFsWDlNc3VJZ1VlSmZ3SlZKaGVIUFZiR0RrSTk3bUN6d1lSUGdTMGc4LU1LRFpvT3RFT1dNR29QU3hxX0dVZTExTnZTYVZKWWMtM1JJOElOSnVDeEl0cjRDZFFYY3dCT01JMU9hTGNSajdqU3R6dzM4MHc2MVNyV0lDeVRHNHJiYUxmS0xjTHVHZFc2RmJHS1lId1MtQ1hnWndDeUpGeGdsWmVsX1VaUXVrRWFXa0ZHeURUaFhmVmVmUHZHOVdXQXd0ZVhuQmtJZlNfanppb1RmeXdhUQ?oc=5",
+   "published": "2026-12-03T08:19:35Z"
+  },
+  {
+   "title": "Israël : Eisenkot mate la rébellion d'un allié et avance vers un gouvernement",
+   "source": "TV5Monde",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlRFeXk3bkFWUVlmTkZTOXItazdIam5kSDNyNWRuNi15SVd5OXZaSkJ4Z0szVm9nUmNWVGgyOUlUemNYQlRtcklUSEt4R2t2elNUeVVhT2Z2bTRrZUhEYmJOUXNEZ3lRejBTYUVTcGtNTTFoZm4wdXZpN2ZjWWNjRF9yZXVOWTNFM1FaTTVHNUszRHFtT3pRV3hHNS05MjhudndhUkkwVi1oLUprQ3dkczF4d2sxOTZzVW5UWHZlUS1FLW5ud2loeg?oc=5",
+   "published": "2026-12-03T08:07:00Z"
+  },
+  {
+   "title": "Israël : Eisenkot déjoue le coup de force d'un allié clé et intensifie ses tractations",
+   "source": "TV5Monde",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb010R0FZWmpHUVJMb3MtbWt6SG9qeElXZF9PTkJ0Rlo2VzFZMGl0ckNXWlRFRlNrMl9kWnpRWXU1d1I5VFVHbGoxOV9MczRrTUVRWC04VE1iQm5fT2xmT25MUHRpcVltTldROV9PLTV4SWEtZWZ4VDZpVjlFbXIyS0RSZFZzSUFPdmUxMVFWNWxZRkdhekItanBrUWlDRG5YZnlaM0NmbjRNbFJZMVJXRkd2Zjd4Nm9vT2VfTmNIVVp4VXVPeUVZVGU0dkNId1FBYW00Q0t1d0h6UQ?oc=5",
+   "published": "2026-12-03T08:07:00Z"
+  },
+  {
+   "title": "Elections législatives en Israël - Eisenkot déterminé à former un nouveau gouvernement malgré les divisions dans son camp",
+   "source": "La Libre.be",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOTWFJcU5QaUttNGdiNVFBNGw0d203SWtrMG5YcmVCeHpEVmdQMG5TODRVTWQ3bDNGY2VlTTVsRnE3SU5sV0VNNVFVYVNCNG15YnhoX2FMbXhEVUlkWGw5NENIdjBObllNdHhDZFZKWW5SREZCV08wdGZ4ZGpBSVdwNm1sV2Y3VDVpRTg1UFFoSEhjTnhCTEtkcjh1SnFvRjI5MGpHM1NWaEl2cnpfdk43bXhLbnlJRkZsNnptT1NFeS0yYk1sc2wyaDduZVJ6ZWxJbjZJdzRveUZ5NXJDMnhScUh6azJubmlBYlFGcGJOb3owN1FPNURyLUh3X2RRMUthZU1WemVMTG1YTFZZRmZ1cWU4SGx6bURseWFjZlJmZkxSUUIxMzdz?oc=5",
+   "published": "2026-12-02T23:45:00Z"
+  },
+  {
+   "title": "Israël : quelle coalition pour faire tomber Netanyahu ?",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261202-isra%C3%ABl-quelle-coalition-pour-faire-tomber-netanyahou",
+   "published": "2026-12-02T22:46:49Z"
+  },
+  {
+   "title": "Une crise de dernière minute complique la voie de Gadi Eisenkot vers la formation d'un gouvernement en Israël",
+   "source": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQUUJFZGJ5M2o3WlFNOW4yWEFOcHhmbDQ4VmtTUEMxT0ZaVi1lLWxZbDlTenptOTdsdlpCT0YzT3dlOGIxdXhaS002MXlZbXJmZmlpYzUzeVVlVkg4R3d0cWt2alBXanRmdkdYTG1FTDdIVVZTNHhTMTBkcURUXzZvRFdycmVSOWNKVFF2OFJKMUI0ZG5kM1kxQW13ajRVODh0M3FSNml4QVdaaTdLLXFuTjlweU9vbHhuU1oxUExpUlpfdlEzY182amR2RV9Ub1FBT19LNFhBMTZ5S0hVOWZrc0ttNEhhOHRfNldXRFJkSmRQWFowemFjcVZSUDhKZVJyZExwVFQ0a2hRc0pwTjBFQ3ZXUjNjVWtYeTQtNmI5NA?oc=5",
+   "published": "2026-12-02T22:36:33Z"
+  },
+  {
+   "title": "Nétanyahou s’accroche par tous les moyens à un pouvoir qui lui échappe",
+   "source": "Libération",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYURMWVpadE9zWmdEMEgwMUptMWUyLWpEcHVHS2FTV2d3bFVSaTRibmRBZkJhUkFJU0EwaW16bkY5STB2S040bE10eFNMSUFyd0lCT2F6cEFvVTVJUFlOMDltTUNUcURFOXRid08xXzA0cWN6c0NMOHloeUpBdy1hMWU5TF9nWkZtY2hXNE42OWRDWllNWUZYd2M1RFdkNThtRHU5ZTdUUnBNSGt6Nk1kUjR3VVd5S1NHaGx4ZVY0cWUtX3dFZG4zM01Hcmo2LUgtVnhXT21QVjhsRWlBc29uMFBOXzQ5bHFjalhyUVNTUk8?oc=5",
+   "published": "2026-12-02T18:29:00Z"
+  },
+  {
+   "title": "Israël : Eisenkot peut-il tourner la page Netanyahu ?",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVZ6dzVEQWkyT3A5RVNoZEhmM05lbkpxalhuS3dNaTlGTE11ZVh1TktOc1dFTnpMWkVXTjZEektJV0ZNc1dVRmhiOHhTN2d4d0tIYWZEV2VpUWFaVEZiRnpjSHA4d1I4NlZwQ3k5LUhQZUk5V01NQXBOQUltMW5xdzhaQjJNVWUyZHdHWUZaQWg3alU3YlRBYlFTeWNhSGw0bHB3dg?oc=5",
+   "published": "2026-12-02T13:17:14Z"
+  },
+  {
+   "title": "Israël: Gadi Eisenkot en passe de former un gouvernement mais avec qui et à quelles conditions?",
+   "source": "TV5Monde",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQm85eXRPYnJSeUdRRlhrUjFMMjFQd1JWZ1RRUF9taVBiYWVKa1lIdmRjajFxSFZxS2YtVnh0S3FGWGJVMWNnWjJSXzNWem5lSHpNRHZXOHYtVjlBeXAtYzlrck91TG5OMmFpSEEzTEZ5SlJOMms5ejZQODN1NXZicWJVcHhaWTByem1NaHlzcmZfWkhQMzJTQ09OVXQ2MHVrbnZScVJ0UUJHaE9sZmMzRjdzZTltVzJHVXFFWHFUeTJ6QTlzZUFCWDhPcjl1UEpYb1dfY2tEZXZRcnpoelg4?oc=5",
+   "published": "2026-12-02T11:13:00Z"
+  },
+  {
+   "title": "Elections législatives en Israël - Israël: Eisenkot tente de rallier les ultra-orthodoxes avant d'annoncer un gouvernement",
+   "source": "La Libre.be",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQU2RmX1JERkRUamJpVUFLaVdrY056WFRZUmJpbDhiZGJDXzdPb1JmYjNKaW0zSFlYWHBNWXVQd3hkZHk1QnZjdWx0ellwa0paaXBnaU5GLXFQd08yTDNsdjZSbTR2b3kxOUg2S041OWNLTXJpSUdOdVdiZWhNQnE0ckp3UUZLaEljX3JPRndSNHdIVFF5ZnpkNEtobnczUUVBNENOY05ianlJNUNueVFfZzZ6eHZiZzBiRC1hZ25pLWFfMlA5THhUVVBmZXh4UXYza0I1QXZGMV9kbDFEVUpBcUdtUlVqOFctVjd5OEZhSUZwOG9DT0tBM3oxT0JHczdaUG9FLU9ublVJQW54LXc0TVFyWGNHWGUtV0tGOHQ5UmdoR2JER3c?oc=5",
+   "published": "2026-12-02T10:25:00Z"
+  },
+  {
+   "title": "Israël: Eisenkot continue à négocier avec les ultra-orthodoxes et les partis arabes pour obtenir une majorité",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261202-isra%C3%ABl-eisenkot-continue-de-n%C3%A9gocier-avec-les-ultraorthodoxes-et-les-partis-arabes-pour-obtenir-une-majorit%C3%A9",
+   "published": "2026-12-02T06:46:34Z"
+  },
+  {
+   "title": "Gadi Eisenkot Devrait Annoncer La Formation De Son Gouvernement Ce Mercredi",
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX1VLb1Uta29jaVEwUGtaUU9QamFpUUFKTjVEQWVIRmUtS2hmV1RydVFGa2RYelRURG1BaGhKc3FrSE9OcFU4SHYwcm9xMFhjckdVRDloTUlxbnZGdjFzNE5wZWQyYW1Rek1TNkgtekxSaHY3MUs0eGRhb2VWU1JZbGJWRzhnTFNQU0l6SlRveFIzVGIzMTByOUIxRTh4RjlrSnlBWEk3M292UW1EQU13aTdiZ29pbU5YLUdYYlJoMG9KeHBjNjloRnBialVXckphZkVzemt3?oc=5",
+   "published": "2026-12-02T06:03:00Z"
+  },
+  {
+   "title": "Elections législatives en Israël - Israël: Donald Trump dit être sur la \"même longueur d'onde\" que Gadi Eisenkot sur l'Iran",
+   "source": "La Libre.be",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNRUFEbVVwdjBlUGZ0bnBLajctVzhhOUJmendKa21QcU5ULUpoa0V1dk5aQnNJcGplaTA5VVFvSGtQTG0zc0poR3RDWUVXcG9INnc3OVZCQU0yNm16eGhhdUp3Y2thcy1EbFRNOGZaSy0zNnE5SEUxYnJUWkZqeGlEVjRYbEljZ2dJbi1tZFBxY0stZWZCblpVajZQWDZzTUJQclpKT1FIUGhabmVLSVoxTFRDUmctQTI3UDlOS1E2UTNveVFFWTFpWDFMcnJ5QmN0MzBod1k2Q1RlVkY3eF9mbkRGSlBGM2Nxd2JZZm1qRWlvZ1diYzk5UDFxdXUxSDNndXk2eXVfZkRiajlmdy1VaExIeXlhQjFpbzBSVnAyNHlYS2M?oc=5",
+   "published": "2026-12-01T18:24:00Z"
+  },
+  {
+   "title": "Élections législatives en Israël : bientôt un nouveau gouvernement ? Gadi Eisenkot scelle un accord clé, mais cherche encore 13 sièges pour la majorité",
+   "source": "Midi Libre",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQZ3BzUlF4VHJkWE9SVkMzLWtSa200dXZ5QXdvS3d0eEhnMFRpbmxYeHFjQi1hZzVpZ3BxSWZnTjNmSEtjc0cyVHl5bjkzbml2NDgtaWhuTzhTME1OajR2MlVoeDBOakVQanFVenZ6QUsyZElOV1Q3TV9wdmktS2NBQkwzQzdGaXdTTEphWlBJdGtfb1NBLUdGS01HTlZRR0s1QmdmaE92VE1jOHZPYm5BeElUWXg2QUNIRW5UN2w1RW9mV3BWNnpTMm9zcE42cTgzOGczSHBNLTF2Q1ZoRDhac2lHRDk2U0lsRDZfSmNHYzAwNThqOW55R2kyMGJteXlQNHdZVTRxTzJoUjZHSE00ckZtYU1pU29BTmNlU1hkTDA?oc=5",
+   "published": "2026-12-01T17:04:00Z"
+  },
+  {
+   "title": "En Israël, Gadi Eisenkot conclut un accord de coalition avec un partenaire de son bloc et promet un gouvernement \"rapidement\"",
+   "source": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPT2RXaHdvWm5kZnBIMnBZTy1FMkVtTzBLMjAyQmtLaHZULU94Nk9uenJsSDQ2WUczY3FGRnVpN0RfYzdYTlFmRW4xRkZzSHVjelRsR3AxOWd5YXBqZUNlTHZjbC1OOXI5MHBtSk9Jcm8xVzl2b0x1TTR6Uk9fODdfNnZBX1ZISVJJd0RPRmJLT3NfU2JScHByN2tueEFqRUtncm4zajBoamc0M29mTDN2b2hDMmc0MGg1dDBzb0RMVFdSaE1EUWFjdWM4RGw5S1lRc0owb01EQS16OFZCZ1J2WXhjT1hERXJueUIzelBOdE9LczNhVld6Qzh1eTdTTWRGWGNMZWt1TFlBSXg5TWRtSWVYNzN0U0ZXLXdmS0wzckY3bTlVSVBLcXZqeFpYeUVY?oc=5",
+   "published": "2026-12-01T13:34:27Z"
+  },
+  {
+   "title": "Israël : Gadi Eisenkot conclut un accord de coalition avec ses partenaires du centre",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/01/israel-gadi-eisenkot-conclut-un-accord-de-coalition_6817206_3210.html",
+   "published": "2026-12-01T13:08:43Z"
+  }
+ ]
+}
