@@ -1,0 +1,133 @@
+{
+ "schema": 1,
+ "updated_at": "2026-12-12T03:38:07Z",
+ "query": "élections israéliennes OR \"législatives en Israël\" OR Knesset when:3d",
+ "feeds": {
+  "Google Actualités": "ok (28)",
+  "Le Monde": "ok (2)",
+  "France 24": "ok (3)",
+  "RFI": "ok (5)"
+ },
+ "items": [
+  {
+   "title": "« L’élection de Gadi Eisenkot représente un espoir comme le camp libéral n’en avait plus connu depuis longtemps en Israël »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/11/israel-l-election-de-gadi-eisenkot-represente-un-espoir-comme-le-camp-liberal-n-en-avait-plus-connu-depuis-longtemps_6820736_3232.html",
+   "published": "2026-12-11T17:00:02Z"
+  },
+  {
+   "title": "Elections législatives en Israël - Le nouveau gouvernement veut rétablir la détention administrative pour les colons",
+   "source": "La Libre.be",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQMDVfQlZhc2xLMVBaY3VIMWtXVFVFeXE1Mm9yRXVBREwwbzR2aFJ3WjYtVTVFVUd2aXBXTnItQjdpQWUyODBSOWtDUzJhbTctX3FyRXdXVENwUWt3UzdFM21SN1J2Ym1FcFpqS1BqX1VxX0VkMjZQYUcxVG16akFGcTBjUnV3RmNvTjNtXzZvZ1pab09wb2Q3Z3cwdmlpLWx1VEF2cUdXdTFsQkhQT1lIWTI1ZUNnb2tvOTBZNW9wZnFKV0JyVWxGU3E5Z3ZqU21ack9tU1BocDhaU3Y3bjFjRU1EcDhwT1Z1Qk5VLVIyaFBXSDRZRXBkUmNjU29adzdQU09IMHlsaWlsUEd4YnRBbEJoYVRfMkdvZklwbEhPV2g?oc=5",
+   "published": "2026-12-11T14:24:00Z"
+  },
+  {
+   "title": "Elections législatives en Israël - Le chef de droits de l'homme de l'ONU salue l'entrée en fonction du nouveau gouvernement",
+   "source": "La Libre.be",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQZWtkdHJiRUFZLWFqTHRlVlpzQU5VekF1V0FJakRoWjFhajBUeXVVQldMSG1ac0puQmpLRWUtZHhxY0xjUi1ETXZaVDNIVzZqSXBneVdPU3QyNGRkUy1XYV9RXzFxN19oVDAtYXVqZTh2V3NUVW5YQVRKZEtTT0FDYTBmU3B4dDUzNlN4Yzl6c000b0xXc0doaTNnc1Z0c0c2RFJrdV9Xc0NrUFJlWDI2eHZYWF9NZEFfdlBDMm80QV9oWXB3bFh3MUwxeW00LUxXZ0t2a3JFWF90MWFjU19ZOXNEdFdhM2pLSk9qRi1nLVJBVkY5VGVEQnkzY3JmQnFLc1ZMaG1JcFJfM1BTaUwtV3pTejlMNFhTdlhsNlFzanVBbFZGU1E?oc=5",
+   "published": "2026-12-11T13:14:00Z"
+  },
+  {
+   "title": "Elections législatives en Israël - Feijoo promet d'\"ouvrir une nouvelle étape\" avec Eisenkot dans les relations avec Israël",
+   "source": "La Libre.be",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOb2p5OGlfSm93YlgxSUMyWEpuVzhuUGpmWGJQYm9FLVFzVTYzR18wRnNIMC13TnNqUjFNZEtDb1ZvLXdpTVBsSW10aDFEYml3LVNwSE9NLU5uM3FwcnlsbGZTOGRpZE5RMExwLURkbkxCS1NBb0FZa0N5MDZDbU12WGpnLVpOeS0wcnhHaThJM3VuUFROMjJnMEZhSWs4Yi1jZEJpNkU3dEwxMFZ2eXdlOGduUENFNGlCRDVJcXVfNDh5ajVSeHRVZFZRLWxXaENnc1gyWm1ZYzk5bXZqSFIxYnZTLXpERnd0ZmFxWFlROHBfV0xza2t2cGpmalIydG9XWjRFWHZzcFREVkZLYW1OWERnLWNXc0MtZUgtMzl2Vm1xZ3Ffc2c?oc=5",
+   "published": "2026-12-11T10:36:00Z"
+  },
+  {
+   "title": "Elections législatives en Israël : Gadi Eisenkot reçoit les félicitations européennes et s’entretient avec Donald Trump",
+   "source": "RTBF",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ3UwLVd6WGhJNVF5ZDNMemNYdHlXZW5FQ2F1dTdvSjJPdEJhVHVOV00ycWFEenBzemRVYUVWY0Q3eEV4WDlWTVI1cTZPV3lCNzdmTU56ZndkNllOUEpEeEI5NFFBdWxDLU1jaVZha1RSMVJnRXhfcnFxTUZRWTRUOFNKQ0UzQmhzQWNiZ2NXc1dIZndlNE9XWVllelNuZFVDTEg2NGhxcFd6T2RabXd6MjhoaVNENTBjd0JvbG1YWl9YYUxmU1JHdGx0ZDA5VEh3TGtvQ3ZMVGUydnNwM1dCMmhla09GS09MVVE?oc=5",
+   "published": "2026-12-11T05:16:34Z"
+  },
+  {
+   "title": "Israël : le gouvernement de Gadi Eisenkot investi après le vote de confiance du Parlement",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNX1hxcjlaYnlUSDh3c2JYRHE0eHphTHF6OTAzSnhDQ21EZjBabVVCMzRCVzVid2g0amR4eWx2c2ktREFnODZYTGVUbnBmWjlYSzE2ZkpibjZkRlgwclM0NzdndUltLUN2RUNHUFNaazVIMDBkZHo1emlmWWVuUDlZTl9YY3VXeU5zQmdpVHI5c1B6cV9SbmdmdTAxakJFUlJRSjJGeWpQOVlseTVRVENVTVFZSnlYQjdjXzhEQnpSRUpISUROaG9GbG13TGNoRnIzU2xZZ250TERKbjFaeXh3Ym14UUhrcnlIZzlWRHJzNUVLakc0T0g5MQ?oc=5",
+   "published": "2026-12-10T20:34:41Z"
+  },
+  {
+   "title": "En Israël, après des semaines d’incertitude, Gadi Eisenkot évince Benyamin Nétanyahou",
+   "source": "Libération",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdlB0aFEtUjk0STNERmhSWnQtZ0F2d3NJSGVjc0k0bGR5Q0wzeUpqMnhmNnJlX2tnZHRpaXpmZFI3S0JiMkJNaGVqTlRreFMwd0pfVG1QSVd1WWJYbi0yRHdqUHJKaG5lam9TSzZxbE53Ukw3aXhRdUsyRk9EM0c5dk1WOGpBSjNqaUtpWVV5THpuZVktdHljU1JTRzJKc1B0SHJERTJhcnRSNngzQWkwVjRid3FST09ZRE5xVlpGR29hMEdxX2Noc3RyM21UTzBsRHkzZUZqcUZNTGhiUmFSYTFKYklLM2s5QmcyeXRISGx6NUVHWVFYaVNuQTctamNWWEE?oc=5",
+   "published": "2026-12-10T20:25:20Z"
+  },
+  {
+   "title": "\"Beaucoup ont découvert le personnage\" : comment le novice Gadi Eisenkot a réussi à négocier pour former un gouvernement en Israël",
+   "source": "Franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPZDRHVmhoQTYxd0s5eXNmZnI4dEdQNFpQSEwwMkdZdnl5aTE1VEhYNGxVLWNrSlZnNENHMk10WjFER3hIbUx4ek9OS0hMVDRiNkthQXhNYjJGNDBUc1oxeUhhVlVsVlBHUVBxbXNCSDJsblZJMklSRi1WZWJ5U3A3OVZYZHRWeEJYOFRzakg3NGp2dDRubmRmNzI1SFVaeXhwdWV1R0tWS3pLMlNzNkI3OHM1OHZJXzZIOHhVOW1US1VWNVNlZnIwWURZeHgxdDVqczVTSUx2UmlVYkowbF82QWwyRDRIWWFXa3Bld1E3RGdHY1pTbi1obGRVYXltS2VxNFBSaktqSEd4QQ?oc=5",
+   "published": "2026-12-10T19:35:56Z"
+  },
+  {
+   "title": "Eisenkot en voie de détrôner Nétanyahou comme premier ministre d’Israël",
+   "source": "Le Devoir",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS01qSVRUWHFHdFlCbTRhencwdUtrTm00d3g3YTR6R2dMVGxxdTdZMWgza2czeElwUFlyU29BOUtuV1FCeFNUUnFYV3BZUmRkNlJ3ZVkycTdjUEV2M0s4LXJRMFlkSU1jdnFLdUhBVHpYVTdRcG9COWZjNFlRb1U0QTdPSGk3OWk2V0ZJYzQ4NXFqM09UY0xzMUVuVQ?oc=5",
+   "published": "2026-12-10T19:10:51Z"
+  },
+  {
+   "title": "Israël: Gadi Eisenkot est investi Premier ministre par la Knesset",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
+   "published": "2026-12-10T18:04:10Z"
+  },
+  {
+   "title": "Des frappes israéliennes tuent au moins 11 personnes dans la bande de Gaza, le jour le plus meurtrier depuis les élections en Israël",
+   "source": "Franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPa1J4ZlBOX3RKZi1UZ19XMjI1bGRrS0w1LXkwNEd0UEVVUUNjN0RibVJKa2FhbEZkMUFUbnlhYWF2cmFyM0NqcDFnaU54VUVHY1BldjgyemZJczlVeHkxSkxlZjdFY3I2RmVoQW05YzlLV0pVcmMyb1NSVVVQN3lvSkw1LTZyN05MYkgyWEI1SC1vTHdXTWY0NklHODh4VjdFSVBHUHdkMVRuM0laNC1JMmc1N0lMd0ZSMENpMmJmaGFoM2ZjREhfZENmMU5oM3RiS2F3YjFibERKYnhBRXBxMUtEMWFZUzN6S1NNUTVXWTM1anhFUXJTU2NpVXloWGFQUXFEX01LaEpBcGk3Y0lPcjR6ZnhhS2VEZVYwcXBvMkhyY1h6R2FYNnVPcUNYRW9YemV0WldVNHllSVE?oc=5",
+   "published": "2026-12-10T18:00:16Z"
+  },
+  {
+   "title": "Israël : Gadi Eisenkot officiellement investi chef du gouvernement par un vote de la Knesset. Retrouvez les principales annonces et réactions.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-israel-le-president-palestinien-pret-a-cooperer-avec-le-nouveau-gouvernement-israelien-s-il-endigue-les-violences-des-colons_6820328_3210.html",
+   "published": "2026-12-10T17:46:27Z"
+  },
+  {
+   "title": "À La Knesset, Yaïr Golan Appelle Israël À Entrer Dans « L’ère Des Décisions",
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaU9kS1g1Q0RsZXhRb05PVFFGVGJacXMzZ3V3dkVQNDNJSmVzcUU0Q0J2Q2xsS1ZvakNEZHdFRjlOWVE0Y3R6TTdUcjA2cElsTHItY05Pc0dxTjBfc2x3VFg2ekNCTC12a0RxVFhzNU5PQ3MzcmtpVjFEcHVDVlJjRGdibmNiRlFxR2FOV1ROb0QwN1NSc0pPMWo1cVhaSzhDalJJYS1VOHBidUE2NzhJc2NtZ1k2UkoydHA4MDJQQ2lNOXM?oc=5",
+   "published": "2026-12-10T17:38:55Z"
+  },
+  {
+   "title": "REPLAY : Benjamin Netanyahu s'adresse à la Knesset avant le vote sur le gouvernement Eisenkot",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-benjamin-netanyahu-s-adresse-%C3%A0-la-knesset-avant-le-vote-sur-le-gouvernement-eisenkot",
+   "published": "2026-12-10T17:19:14Z"
+  },
+  {
+   "title": "REPLAY : discours de Gadi Eisenkot à la Knesset avant le vote de confiance",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-discours-de-gadi-eisenkot-%C3%A0-la-knesset-avant-le-vote-de-confiance",
+   "published": "2026-12-10T17:05:05Z"
+  },
+  {
+   "title": "À La Knesset, Gadi Eisenkot Promet D'ouvrir Un Nouveau Chapitre Dans L'histoire D'Israël",
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVlRGRTRadWxXNkltM19xZWZhQWpGdGlPUFc4YnlzLXYwVV9CSUNkWE1wQUE3d1ZTd05ZSmloWUVERkNHWklBdGJXVUFTUWltQXppRDY0dEtUYjdTQ0xwc01LampRN2ZsOHdudHJDLWgtWk5sbFNKYmstNlV6dHlRYmx4T2piemYtTEd1ZUdFcm9fSGROT0R6cmZfZmptekdxNjUtai1kNUlmMXhHQklkZzFlQWg5cjdNUW1TMDJPRTRIejdxdTZzdnVmTEhBOERvR1pMXzlYMA?oc=5",
+   "published": "2026-12-10T16:32:19Z"
+  },
+  {
+   "title": "Benjamin Netanyahu pourrait perdre le pouvoir ce jeudi : voici les cinq défis majeurs qui attendent le prochain Premier ministre israélien",
+   "source": "Midi Libre",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPXzdrbXNXYTFNNFNTbDAxNzhPNmFlNjd6bzZaV2FEX095eVc3OXJQUHVseWtiZUtkVUo4WWJsejA5WTFYampQbV91TEVaeTVSdnZweEJGcVNHc1BkUndBRkdYbjVwcVF0aHRHa0FSWHpwbDBqa2ttUXlHREZsWmFXZTFjWVRZVEtxUVlhRWRudnhmeTBueWVtRTlrenRmUXVRM3lhUmo2TkVSQkJ2MHdXbTVpRzl1eVllaGNBRzcxazdxaDVBQnZJbzd4OGl0QUJyTlBETE85em1JV1F0NFpRb0VKdXZaenFEMUFYaUw0SE9TbkVBa2RHN0UyWGZoMlN6WjdiWkMwMjRsSWQ5WEpDNXIyZjE?oc=5",
+   "published": "2026-12-10T15:31:00Z"
+  },
+  {
+   "title": "Israël : le programme d’Eisenkot soumis au vote de la Knesset",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-le-programme-d-eisenkot-soumis-au-vote-de-la-knesset",
+   "published": "2026-12-10T13:30:51Z"
+  },
+  {
+   "title": "Israël: «L'objectif de cette coalition gouvernementale d'Eisenkot c'est de mettre Netanyahu dehors»",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261210-isra%C3%ABl-l-objectif-de-cette-coalition-gouvernementale-d-eisenkot-c-est-de-mettre-netanyahu-dehors",
+   "published": "2026-12-10T10:36:37Z"
+  },
+  {
+   "title": "Israël: Eisenkot soumet son gouvernement au vote de la Knesset et espère tourner la page Netanyahu",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0c0d0FyRWRaajdsdExsZ1FLaklmcXlDeTNUTFI5c3VsQ3NKNmlNbzlxUDlCSm92MWN0MjdOdG8xYks5dmJYVnB5NEdNbnVEVnUzb255VG9yNnJrQXJaOGJSd3c2OVh4d19GX3ZDVzNObTg2Mnl4ZXd1YVVCS3k3UVdGTnBkdGtJQlJNUW5kMUxnMGpkVHhBeXJVRUh0RXpQR2ZZVmNTbnJ1MV9lYWVERzFWTWNDbDBGZTBrYmY2SjhfSTJWcDNLX3pqY2RJbUFGNm1MN2loWXcyNjI5NTNvM1YtMW1CQQ?oc=5",
+   "published": "2026-12-10T07:22:37Z"
+  }
+ ]
+}
