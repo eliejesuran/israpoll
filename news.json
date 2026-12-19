@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "updated_at": "2026-12-19T13:37:41Z",
+ "query": "élections israéliennes OR \"législatives en Israël\" OR Knesset when:3d",
+ "feeds": {
+  "Google Actualités": "ok (3)",
+  "Le Monde": "ok (0)",
+  "France 24": "ok (0)",
+  "RFI": "ok (1)"
+ },
+ "items": [
+  {
+   "title": "Eisenkot affirme qu'Israël ne quittera pas Gaza dans un \"avenir proche\"",
+   "source": "RTBF",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOanExeS1mMHBZV2dYRldZVTY4ZWVoekFOY1Q2SEVGLTBGTWs3S1NjakVQRnAtZnR1YTlHVXZHUnZUck93YmJHMzU3aEVnMXJlVWZmeFNKZXd3OHJZY1VMWnpGdGxiZWVCUnJtR1JYMTQ2UGhYTFkwdFVoMXVCTEZNUmZmeEFoNEF1WjMzcExhRmhFZlhpUjlDc3RmUWRocUhxVWJVeWFPVnRRQQ?oc=5",
+   "published": "2026-12-18T13:46:02Z"
+  },
+  {
+   "title": "Manifestations en Israël : une flambée de violences anti-Arabes",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWWU3WGotS0dYM3JuM2pFTktBNE1ic3BBSDM5bFJvTk9pTGFWWTA5LWNSUVIxMVV1V29YTlQzN2JpNEt3a28tV2VVREZtUl9kNDRtR1dVcWtPVWhkLS02SE1DaExIMlA4RjU5dzhybTN3VGNBYUxzNEo5a2t1SVN2TzJOTWtJSEdYbXZ6V2lXb0R3TUJNRVZIZElPS2Jyamx4YnlvWEY4LWdqOGRvbVp1MzhtX1pzd3FJbkQ0?oc=5",
+   "published": "2026-12-18T10:39:23Z"
+  },
+  {
+   "title": "Israël : les premiers jours agités du gouvernement Eisenkot",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3ZHejV1TU8yMkgyYWpkb3hCYUxkWmxlN1JuVGQyNXZrYmZSVE1fMkpqMDdRTGZaSVRYX0xrdHVFbXFxM09zVmgweVJfdnpSQ2FQanBoRktXUWxDVkhVRE1wbzFBeFJVbzVFdWlaaVEyTDNJaUFVeFdCT05NR3BoUWRGUVlhODh3NTVleDZrRHNPYnh1d2hEREZMLXhnRkpoTDU4M1dDcVdVejJoeS14TXk2cVhqRFdp?oc=5",
+   "published": "2026-12-17T16:43:29Z"
+  },
+  {
+   "title": "Israël : le nouveau gouvernement promet à l'UE d'agir contre les colons en Cisjordanie",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcXNTRzMtYTNraG44WWxDLVp3UXotejA1dko1SzlwRGNkSTMtUzFRWGhndWE3S3ZBcHFaN1FTU1MwSzJFMzUwdzBLZVF4bXVWUktuclE3NUZnYkJSYXNNcEhtUG93UkZjaGFtNTdVbS1CblYyYjJ5QlBxSU1mVXdkdXJ2X1o2ZDZoOEJPV1ZtNFJTb2Y4UjJBcHdlUndVV1NJTTY2WFdQVzlNbEZVdDZmQVotQVlYcnF4VGNqTE05QmNFcnpHcGljRWhFNVB2a3ZMbnUxZkVVVWpWWVhEbktjVQ?oc=5",
+   "published": "2026-12-16T12:32:44Z"
+  },
+  {
+   "title": "Mansour Abbas prévient que le soutien de Raam au gouvernement Eisenkot n’est pas « illimité » et réclame son entrée dans la coalition",
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNcUo0dFFKdGNfLUVmUm9qODF6Rm1mcDVkMzNiSnJYMVNQRXpUbnA1WWc0X01MWEM0S05IRkcyZjdwa21aS3I3MUp0dUlVeF9oR0l3dXIzZ085M1IwZTJLTU8xSjF1QUs0MlNrd2JHcVlrLWZxMjJrUk9wcUJXeDcwX0lBUmlCVzVGVks4cllJMkdkSV9SMTZ1c0Z1MFRkMFl5eTJUZDVpTEd2LTVobmQ0STlEOE4zcGpwVDU5UllmVHZfUzk3X3l5dUNQWWNSMlNhSjFRUnA1MG9NNmhza2VYNWpaS3NIaGE4QU44eWdkUUNmNDNMc1VTMS1WQ1FxN3pSNktVemlxRkx3U1liMXNn?oc=5",
+   "published": "2026-12-16T08:18:00Z"
+  }
+ ]
+}
