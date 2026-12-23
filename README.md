@@ -1,5 +1,7 @@
 # IsraPoll 🇮🇱 — élections israéliennes 2026, en direct
 
+> **Site fermé le 23 décembre 2026.** GitHub Pages est désactivé et plus rien n'est collecté. Le code reste disponible ; les derniers chiffres (résultats définitifs de la CEC) sont figés dans [`data/live.json`](data/live.json). Pour les consulter : `python3 -m http.server 8765` depuis un clone. Ce qui suit décrit le fonctionnement pendant le scrutin.
+
 Un site statique (HTML + JS, **sans build ni dépendance**) en trois pages pour les élections à la 26ᵉ Knesset du **27 octobre 2026** :
 
 1. **Accueil** (`index.html`) : l'hémicycle, un **simulateur de coalition** (coche des partis, vois si ta coalition a la majorité, partage-la par lien), le duel Yashar vs BB et **l'actualité du scrutin** (titres de la presse francophone, avec un lien vers chaque article) ;
@@ -29,11 +31,11 @@ Structure : `index.html`, `resultats.html`, `analyse.html` ; `css/site.css` (sty
 - **Aucun sondage n'est affiché** (ni sondages d'avant-scrutin, ni sorties des urnes) : tant que la CEC n'a rien publié, l'hémicycle, le tableau et le simulateur restent vides — sauf le relais presse, explicitement étiqueté « non officiel » (voir plus bas).
 
 ### Actualités : titres de presse relevés par le collecteur
-Les flux RSS des médias n'envoient pas d'en-tête CORS : la page ne peut pas les lire. Le collecteur (`scripts/live.sh`, toutes les ~10 min) lance `scripts/fetch_news.py` ; [`.github/workflows/news.yml`](.github/workflows/news.yml) fait la même chose, mais GitHub ne déclenche ses exécutions planifiées que très irrégulièrement (une seule en ~20 h sur ce dépôt) : c'est un filet de secours, qu'on peut aussi lancer à la main (*Run workflow*). `fetch_news.py` lit Google Actualités (recherche en français) et les flux « Moyen-Orient » du Monde, de France 24 et de RFI, puis publie `news.json` sur la branche orpheline `news` (force-push : l'historique ne grossit pas). La page le lit via `raw.githubusercontent.com` ; `data/news.json`, un instantané versionné, sert de repli.
+Les flux RSS des médias n'envoient pas d'en-tête CORS : la page ne peut pas les lire. Le collecteur (`scripts/live.sh`, toutes les ~10 min) lance `scripts/fetch_news.py` ; `fetch_news.py` lit Google Actualités (recherche en français) et les flux « Moyen-Orient » du Monde, de France 24 et de RFI, puis publie `news.json` sur la branche orpheline `news` (force-push : l'historique ne grossit pas). La page le lit via `raw.githubusercontent.com` ; `data/news.json`, un instantané versionné, sert de repli.
 - Seuls quatre champs sont repris : **titre, média, lien, date**. Aucun texte d'article.
 - Sélection : presse d'information généraliste (constante `MEDIA` dans le script, à compléter au besoin ; ni sites d'opinion ou confessionnels, ni médias d'État étrangers), titres parlant d'Israël (et d'un scrutin pour les flux généralistes), 4 jours au plus, 3 titres par média au maximum.
 - Une source en panne ne retire rien : les articles déjà recueillis restent jusqu'à leur péremption ; si tout est en panne, le dernier fichier publié reste en place.
-- Lancer à la main : onglet *Actions → Actualités → Run workflow*, ou `python3 -I scripts/fetch_news.py --out news.json`.
+- Lancer à la main : `python3 -I scripts/fetch_news.py --out news.json`.
 
 ### Participation : relevée automatiquement
 La CEC publie la participation toutes les ~2 h sans flux lisible. Le collecteur lit le live-blog de NBC News, qui cite chaque relevé de la CEC (heure + chiffre + comparaison 2022) dans un JSON structuré, ~1 h 30 après l'heure de référence. Le parseur est volontairement strict (mention de la CEC et de la participation, heure locale, plage 07:00–22:00, chiffre qui ne recule pas) : en cas de doute il ignore l'entrée. `source.fetch.turnout` de `live.json` dit si la lecture a marché. Un relevé saisi à la main dans `manual.json` prévaut pour la même heure.

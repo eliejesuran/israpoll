@@ -2,7 +2,7 @@
 """Titres de presse en français sur les élections israéliennes -> news.json.
 
 Les flux RSS des médias n'envoient pas d'en-tête CORS : un navigateur ne peut pas les lire. Ce script (lancé toutes les
-~10 min par .github/workflows/news.yml) fait le relais et ne retient que quatre champs par article : titre, média, lien, date.
+~10 min par scripts/live.sh) fait le relais et ne retient que quatre champs par article : titre, média, lien, date.
 Aucun texte d'article n'est copié ; chaque titre renvoie vers l'article du média.
 
 Sources :

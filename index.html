@@ -112,7 +112,7 @@
    Page d'accueil : hémicycle, simulateur de coalition, duel Yashar vs BB, actualités.
    (code commun : js/common.js)
    ===================================================================== */
-// Actualités : titres relevés par .github/workflows/news.yml sur la branche `news` ; data/news.json (instantané) en repli.
+// Actualités : titres relevés par scripts/live.sh sur la branche `news` ; data/news.json (instantané) en repli.
 const NEWS_SOURCES = [
   { url: `https://raw.githubusercontent.com/${REPO}/news/news.json`, bust: true },
   { url: "data/news.json", bust: true, fallback: true },

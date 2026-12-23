@@ -1,9 +1,10 @@
 # CLAUDE.md — IsraPoll, gabarit de suivi des résultats d'une élection
 
 Site statique (hémicycle, simulateur de coalition, résultat brut, comparaison avec l'élection précédente, fil de presse) alimenté par un
-collecteur Python/bash. **Première instance : les élections israéliennes du 27 octobre 2026** (26ᵉ Knesset, scrutin terminé).
+collecteur Python/bash. **Première instance : les élections israéliennes du 27 octobre 2026** (26ᵉ Knesset).
+**Instance fermée le 23/12/2026** : plus de site en ligne, plus de collecte (détail : §A.1). Ne rien relancer sans demande du propriétaire.
 Projet **indépendant et open source** (MIT), non affilié à l'autorité électorale.
-Dépôt : <https://github.com/eliejesuran/israpoll> · site : <https://eliejesuran.github.io/israpoll/> (GitHub Pages, branche `main`).
+Dépôt : <https://github.com/eliejesuran/israpoll> · ancien site : `https://eliejesuran.github.io/israpoll/` (GitHub Pages désactivé).
 
 **Comment lire ce fichier**
 - *Adapter l'outil à une autre élection ou un autre pays* → lis §1 (règles, valables pour toute instance), puis **§3, ton point d'entrée**.
@@ -177,7 +178,7 @@ du travail se déplace des constantes vers le modèle.
 | · parseurs | `parse_csv`, `parse_html`, `parse_turnout` (phrases NBC, « Central Elections Committee », plage 7–22 h, « 2022 »), `parse_press`, `parse_wiki` (modèle `{{Election results}}`, date « October 2026 »), `build` (`== 120`, nom de l'autorité) | un parseur par format de source |
 | `scripts/cec_manual.py`, `scripts/import_csv.sh` | assistants de saisie/import ; l'import reconnaît le fichier à l'en-tête CSV `כשרים` | clé `cec` de `manual.json` |
 | `scripts/fetch_news.py` | `GOOGLE_QUERY`, `FEEDS`, `HOSTS`, `MEDIA`, `ALIASES`, regex `ISRAEL` et `ELECTION` (pays, langue) | presse francophone |
-| `scripts/live.sh`, `deploy/jetson/*`, `.github/workflows/news.yml` | `SUPERVISED` (chemin `*/israpoll-collector/work/repo`), verrou `israpoll-live.lock`, dépôt dans `run.sh`/`install.sh`, nom du workflow | `israpoll-collector` |
+| `scripts/live.sh`, `deploy/jetson/*` | `SUPERVISED` (chemin `*/israpoll-collector/work/repo`), verrou `israpoll-live.lock`, dépôt dans `run.sh`/`install.sh` | `israpoll-collector` |
 | `data/manual.json` | `turnout` (heures locales + `prev2022`), `final_turnout_est`, `cec`, `final` | — |
 | `index.html` | `<title>`/méta/og, `lang`, polices (Heebo = hébreu), favicon, `aria-label` de l'hémicycle, `#steps` (déroulé), `PRESETS`, `DUEL` + `renderDuel`, majorité **61** et total **120** en dur, `NEWS_SEARCH`, bloc « Sources et méthode » | duel Yashar–BB |
 | `resultats.html`, `analyse.html` | titres, textes, seuil, 61/120 en dur (barres de 120 sièges), « 2026 contre 2022 » | — |
@@ -291,7 +292,7 @@ Plusieurs collecteurs peuvent publier : chacun adopte les chiffres plus avancés
 **Génériques**
 - **CORS** : ni les autorités, ni les RSS de presse ne l'autorisent ⇒ relais obligatoire. `raw.githubusercontent.com` et `api.github.com` l'autorisent.
 - **GitHub Actions** : depuis ses serveurs une autorité peut répondre au défi anti-bot ; les exécutions planifiées (`schedule`) sont **très irrégulières** (Israël : une
-  seule exécution de `news.yml` en ~20 h) ⇒ tout est fait par le collecteur, le workflow n'est qu'un filet (B2).
+  seule exécution de `news.yml` en ~20 h) ⇒ tout faire par le collecteur (le workflow `news.yml`, simple filet, a été retiré à la fermeture).
 - **Caches** : `raw.githubusercontent.com` = 5 min (la chaîne `?t=` n'y change rien) ; API GitHub = 60 s + ETag, **60 requêtes/h/IP** (la page s'en détache sous 5
   restantes) ; jsDelivr : l'API de purge répond `throttled: true` après quelques dizaines d'appels ⇒ abandonné ; GitHub Pages = 10 min (B3).
 - **Branches `data` et `news`** : orphelines à un seul commit, **force-push** volontaire (l'historique ne grossit pas) ; n'y mettre rien d'autre que `live.json` / `news.json`.
@@ -362,7 +363,6 @@ comparaison de participation à la même heure de 2022 (`turnoutRef`) ; déborde
 | # | Où | Défaut | Impact / piste |
 |---|---|---|---|
 | B1 | `data/live.json`, `data/news.json` | Instantanés statiques recopiés à la main le 28/10 (16:28Z), périmés dès le tour suivant, servis en **dernier recours** si l'API GitHub **et** `raw` échouent *(structurel)* | La page afficherait un état ancien (le chip « dernier relevé » le montre en orange). Piste : job qui recopie `data`/`news` dans `main`, ou supprimer ces replis |
-| B2 | `.github/workflows/news.yml` | `schedule` rarement déclenché (§5), double le travail du collecteur *(structurel)* | Inoffensif : filet. Piste : retirer `schedule`, garder `workflow_dispatch` |
 | B3 | pages HTML | Seul `js/common.js` est versionné (`?v=20261105`, **à changer à chaque modification de ce fichier** : sinon une page HTML neuve qui appelle une fonction ajoutée à `common.js` plante ~10 min, le temps du cache de Pages) ; `css/site.css` et les autres `js/*.js` ne le sont pas *(structurel)* | Décalage HTML/JS possible sur les fichiers non versionnés. Piste : `?v=<date>` partout |
 | B4 | menu (`.nav`) | Sur écran étroit le menu défile horizontalement ; « Sources » est partiellement coupé | Cosmétique ; piste : menu repliable sous 700 px |
 | B5 | `index.html` | Le simulateur ne propose que les partis à ≥ 1 siège dans la source active ; un lien partagé contenant un parti à 0 siège l'ignore sans message | Voulu, mais sans message |
@@ -387,9 +387,12 @@ comparaison de participation à la même heure de 2022 (`turnoutRef`) ; déborde
 - Autorité : CEC — tableau national `votes26.bechirot.gov.il/nationalresults`, fichier par localité `media26.bechirot.gov.il/files/expc.csv` (en-têtes hébreux ; somme = résultat
   national ; vérifié sur 2022). Proclamation au journal officiel (*Reshumot*) au plus tard le 4 novembre 2026.
 - Site : français, trois pages (`index`, `resultats`, `analyse`). Sources non officielles : Wikipédia (défaut), The Petek ; participation : live-blog NBC News (JSON-LD).
-- **État au dernier commit (`2a6c759`, 28/10/2026)** : `manual.final` valait `false`, lecture du site de la CEC arrêtée, base de calcul par défaut = Wikipédia. Passer `final` à `true` est le
-  geste de clôture (§4 « Après »). La suite (gel du site, archivage de `live.json`, arrêt du Jetson, révocation de la clé, B15) **n'est pas vérifiée** : relire `git log` et `data/manual.json`
-  avant d'affirmer où en est l'instance.
+- **Fermeture (23/12/2026)**, à la demande du propriétaire (« plus vraiment utile ») :
+  - `manual.final = true` ; résultats définitifs de la CEC (38 listes, sièges attribués) figés dans `data/live.json` (identique au dernier `live.json` publié, 05/11).
+  - GitHub Pages désactivé ; workflow « Actualités » désactivé et supprimé (il publiait encore `news` ce jour-là) ; branches `data` et `news` supprimées.
+  - Aucune clé de déploiement enregistrée sur le dépôt (vérifié). Aucune tâche planifiée locale, ni processus ni crontab du collecteur sur le Mac.
+  - **Jetson non vérifié** : connexion SSH refusée (clé non chargée). Il ne peut plus publier (pas de clé de déploiement) ; arrêt et ménage : §A.3.
+- **Rouvrir** : réactiver Pages (*Settings → Pages → `main` / root*) ; la page retombe sur `data/live.json` faute de branche `data`. Le workflow se retrouve dans l'historique git.
 
 ### A.2 Calculs et choix éditoriaux
 - **Sièges** : seuil 3,25 % des bulletins valides ; quotient national ; restes par plus forte moyenne (Bader-Ofer) ; accords de surplus déclarés (`PACTS`) : Ensemble–Israël
@@ -412,6 +415,8 @@ comparaison de participation à la même heure de 2022 (`turnoutRef`) ; déborde
 - Lecture seule : `ssh <utilisateur>@<ip-du-jetson> 'tail -20 ~/israpoll-collector/work/live.log; ps -eo pid,etimes,cmd | grep "[i]srapoll"; crontab -l'`. Arrêt propre : retirer
   les 2 lignes `israpoll-collector` du crontab **puis** tuer les PID.
 - Le Mac peut lancer la même boucle (`scripts/live.sh`) ; préférer le Jetson.
+- **Retrait après fermeture** (à faire sur le Jetson si ce n'est pas déjà fait ; ne toucher à rien d'autre sur la machine) : retirer les lignes `israpoll-collector`
+  du crontab, tuer les PID du superviseur et de `live.sh`, puis supprimer `~/israpoll-collector/`.
 
 ### A.4 Chiffres de la CEC (le site bloque depuis le soir du scrutin ; lecture arrêtée le 28/10)
 1. Le collecteur n'interroge pas le site de la CEC (`source.fetch.csv` : « site de la CEC non interrogé »). Pour essayer : `CEC_POLL=1 scripts/live.sh` (journal
@@ -432,3 +437,4 @@ comparaison de participation à la même heure de 2022 (`turnoutRef`) ; déborde
 - 28/10 : section « Blocs pressentis » supprimée ; « Résultat brut » déplacé en annexe ; page « 2026 contre 2022 » ; code commun extrait (`css/site.css`, `js/common.js`) ; relevé des
   actualités transféré au collecteur (le cron de GitHub Actions ne part pas).
 - 05/11 : `CLAUDE.md` refondu en gabarit réutilisable pour une autre élection ou un autre pays (§3 et annexe A) ; aucun code modifié.
+- 23/12 : **instance fermée** (Pages, workflow, branches `data`/`news`) ; le code et le gabarit restent (§A.1).
